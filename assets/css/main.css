@@ -98,7 +98,7 @@ input, select, textarea {
 		}
 
 	body, input, select, textarea {
-		color: #a2a2a2;
+		color: #333333;
 		font-family: "Source Sans Pro", Helvetica, sans-serif;
 		font-size: 16pt;
 		font-weight: 400;
@@ -122,12 +122,12 @@ input, select, textarea {
 		}
 
 	strong, b {
-		color: #787878;
-		font-weight: 400;
+		color: #313131;
+		font-weight: bold;
 	}
 
 	em, i {
-		font-style: italic;
+		font-style: normal;
 	}
 
 	p {
@@ -2123,7 +2123,7 @@ input, select, textarea {
 				width: 100%;
 			}
 
-		.image.fit {
+		/* .image.fit {
 			display: block;
 			margin: 0 0 2em 0;
 			width: 100%;
@@ -2131,7 +2131,7 @@ input, select, textarea {
 
 			.image.fit img {
 				width: 100%;
-			}
+			} */
 
 		.image.avatar {
 			border-radius: 100%;
@@ -3193,7 +3193,30 @@ input, select, textarea {
 				}
 
 	}
-
+	.tech-stack {
+		list-style: none;
+		padding: 0;
+		margin: 0.5em 0 0 0;
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5em;
+		font-size: 0.65em;
+	}
+	
+	.tech-stack li {
+		background: #eee;
+		padding: 0.2em 0.5em;
+		border-radius: 0.4em;
+		color: #333;
+	}
+	
+	.image.fit {
+		width: 100%;
+		height: 250px; /* You can adjust this value as needed */
+		object-fit: cover; /* Ensures the image fills the box and crops if necessary */
+		border-radius: 8px; /* Optional: rounded corners for aesthetics */
+	}
+	
 /* XSmall */
 
 	@media screen and (max-width: 480px) {
