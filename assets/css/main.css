@@ -3217,6 +3217,45 @@ input, select, textarea {
 		border-radius: 8px; /* Optional: rounded corners for aesthetics */
 	}
 	
+.skills-section {
+	text-align: center;
+	padding: 2em 1em;
+}
+
+.skills-section h2 {
+	color: #008cdd;
+	font-size: 2em;
+	margin-bottom: 0.5em;
+}
+
+.skills-section p {
+	color: #555;
+	font-size: 0.79em;
+	margin-bottom: 2em;
+}
+
+.skills-list {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 0.75em;
+}
+
+.skills-list span {
+	background-color: #383838;
+	color: white;
+	padding: 0.5em 1em;
+	border-radius: 999px;
+	font-size: 0.79em;
+	white-space: nowrap;
+	transition: background-color 0.3s;
+}
+
+.skills-list span:hover {
+	background-color: #464646;
+	cursor: default;
+}
+
 /* XSmall */
 
 	@media screen and (max-width: 480px) {
